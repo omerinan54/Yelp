@@ -1,3 +1,4 @@
+![Yelp](https://img.shields.io/badge/Yelp-D32323?style=for-the-badge&logo=yelp&logoColor=white)
 # 🍽️ Yelp Restoran Analizi, Segmentasyon & Kapanma Riski Erken Uyarı Platformu
 
 ![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
