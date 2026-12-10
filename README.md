@@ -10,7 +10,8 @@
 
 > **Kaggle Yelp Dataset** verileri (**52.234 restoran**, **727 kategori**, **14 eyalet**, **941 şehir**, **8,5 milyon check-in**) kullanılarak; ABD ve Kanada'daki restoranların bölgesel performansını, kategori dinamiklerini ve işletme özelliklerinin müşteri etkileşimine etkisini inceleyen; **K-Means** ile segmentasyon ve **LightGBM + SHAP** ile kapanma riski tahmini gerçekleştiren uçtan uca veri analitiği ve makine öğrenmesi projesi.
 
-🔗 **[Canlı İnteraktif Data Studio Raporunu Aç]([https://datastudio.google.com/s/jlYblCbHgIE](https://datastudio.google.com/reporting/39ac16ee-62f9-4a94-81e8-af9369486a1a))** --> 
+🔗 **[Canlı İnteraktif Data Studio Raporunu Aç](https://datastudio.google.com/reporting/39ac16ee-62f9-4a94-81e8-af9369486a1a)** --> 
+
 **Veri Kaynağı:** [Kaggle — Yelp Dataset](https://www.kaggle.com/datasets/yelp-dataset/yelp-dataset)
 
 ---
